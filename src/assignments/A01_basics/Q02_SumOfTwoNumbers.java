@@ -1,6 +1,6 @@
 //Take two numbers and print the sum of both.
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.*;
 

@@ -1,6 +1,6 @@
 //Calculate Depreciation of Value
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

@@ -1,7 +1,7 @@
 //Input currency in rupees and output in USD.
 //1 dollar = Rs 91.77
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

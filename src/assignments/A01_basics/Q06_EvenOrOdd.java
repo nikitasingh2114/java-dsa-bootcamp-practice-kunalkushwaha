@@ -1,6 +1,6 @@
 //Write a program to print whether a number is even or odd, also take input from the user.
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

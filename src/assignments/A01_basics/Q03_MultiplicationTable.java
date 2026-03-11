@@ -1,6 +1,6 @@
 //Take a number as input and print the multiplication table for it.
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

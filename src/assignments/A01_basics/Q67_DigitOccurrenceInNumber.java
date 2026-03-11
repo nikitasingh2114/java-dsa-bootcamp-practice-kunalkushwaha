@@ -1,6 +1,6 @@
 //Write a program tto count the max occurrence of a digit in  1385757879;
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.*;
 import java.util.*;

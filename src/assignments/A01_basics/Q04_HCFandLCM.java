@@ -1,6 +1,6 @@
 //Take 2 numbers as inputs and find their HCF and LCM.
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

@@ -1,6 +1,6 @@
 //Input a year and find whether it is a leap year or not.
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.*;
 

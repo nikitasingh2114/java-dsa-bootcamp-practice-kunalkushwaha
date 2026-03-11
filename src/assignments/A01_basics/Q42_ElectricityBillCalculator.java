@@ -10,7 +10,7 @@
 After calculating the bill amount, add a 20% surcharge if the bill exceeds ₹400.
  */
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

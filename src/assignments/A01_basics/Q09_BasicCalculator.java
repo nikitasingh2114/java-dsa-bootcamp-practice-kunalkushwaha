@@ -1,6 +1,6 @@
 //Take in two numbers and an operator (+, -, *, /) and calculate the value. (Use if conditions)
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

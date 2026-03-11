@@ -3,7 +3,7 @@
 // from a list of numbers (N) entered by the user.
 // The list terminates when the user enters a zero.
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

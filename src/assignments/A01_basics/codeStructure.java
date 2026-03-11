@@ -1,4 +1,4 @@
-package basics;
+package assignments.A01_basics;
 
 public class codeStructure {
 }

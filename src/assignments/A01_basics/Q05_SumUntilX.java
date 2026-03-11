@@ -1,6 +1,6 @@
 //Keep taking numbers as inputs till the user enters ‘x’, after that print sum of all.
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;

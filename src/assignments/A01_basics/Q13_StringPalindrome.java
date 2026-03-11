@@ -1,6 +1,6 @@
 //To find out whether the given String is Palindrome or not.
 
-package basics;
+package assignments.A01_basics;
 
 import java.io.BufferedReader;
 import java.io.InputStreamReader;
